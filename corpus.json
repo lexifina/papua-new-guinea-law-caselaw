@@ -1,0 +1,11 @@
+{
+  "path": "papua-new-guinea/national/caselaw",
+  "name": "Papua New Guinea case law",
+  "language": "en",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "Decided",
+  "corpus": "pg/national/caselaw",
+  "coverage": "2 decisions of the courts of Papua New Guinea, one file and one commit each, dated the day of decision",
+  "record_note": "Court decisions, not laws. Published by Lexifina for free, non-commercial public access, with the source named. The terms the decisions are reused under are in LICENSE."
+}
